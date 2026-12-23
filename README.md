@@ -108,3 +108,7 @@ BCA Graduate | Python and MySQL Learner
 ## Project Status
 
 Version 1.0 – Basic Student Management System completed.
+
+## Application Screenshot
+
+![Student Management System Main Menu](screenshots/main-menu.png)
